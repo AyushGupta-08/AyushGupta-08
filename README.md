@@ -6,6 +6,7 @@ I'm a CS / Software Engineering student building web applications and exploring 
 - Building responsive web apps with React, TypeScript, Tailwind CSS, and Supabase
 - Learning how AI agents work — tool calling, memory, and agent workflows
 - Contributing to open-source projects and sharpening my Git & GitHub fundamentals
+- Practicing competitive programming and problem-solving
 
 ### Featured Projects
 - **[surendra-sir-chemistry-web](https://github.com/AyushGupta-08/surendra-sir-chemistry-web)** ([Live site](https://surendra-sir-chemistry-web.lovable.app/)) — Website for Surendra Sir's Chemistry tuition classes (ICSE & CBSE, Classes 9–12) in Jamshedpur, with course info, Supabase-backed student reviews with RLS, sample notes hosted via GitHub Releases, and CI checks (`React`, `TypeScript`, `Vite`, `Tailwind CSS`, `shadcn/ui`, `Supabase`).
