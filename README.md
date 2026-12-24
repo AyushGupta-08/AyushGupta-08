@@ -14,3 +14,4 @@ I'm a CS / Software Engineering student building web applications and exploring 
 
 ### Get in Touch
 - **Email:** [ayushgupta010108@gmail.com](mailto:ayushgupta010108@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ayush-gupta-b4789939a](https://www.linkedin.com/in/ayush-gupta-b4789939a)
