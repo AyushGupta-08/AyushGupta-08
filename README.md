@@ -7,13 +7,25 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AyushGupta-08&label=SIGNAL_HITS&color=7c5cff&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-00f5a0?style=flat-square&labelColor=0b1020" alt="Status" />
-  <img src="https://img.shields.io/badge/MODE-DARK_TERMINAL-00f0ff?style=flat-square&labelColor=0b1020" alt="Mode" />
+  <img src="https://komarev.com/ghpvc/?username=AyushGupta-08&label=SIGNAL_HITS&color=6d28d9&style=flat-square" alt="Profile views" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/STATUS-BUILDING-047857?style=flat-square&labelColor=0b1020">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/STATUS-BUILDING-047857?style=flat-square&labelColor=1e293b">
+    <img src="https://img.shields.io/badge/STATUS-BUILDING-047857?style=flat-square&labelColor=0b1020" alt="Status" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MODE-DARK_TERMINAL-0369a1?style=flat-square&labelColor=0b1020">
+    <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/MODE-LIGHT_TERMINAL-0369a1?style=flat-square&labelColor=1e293b">
+    <img src="https://img.shields.io/badge/MODE-DARK_TERMINAL-0369a1?style=flat-square&labelColor=0b1020" alt="Mode" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg?v=cyberpunk">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=cyberpunk">
+    <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  </picture>
 </p>
 
 ### `$ cat ~/profile.yml`
@@ -22,18 +34,27 @@
 user: Ayush Gupta
 handle: "@AyushGupta-08"
 role: "CS / Software Engineering Student"
-tagline: "Building web apps, exploring AI agents, and shipping open source."
+tagline: >-
+  Building web apps, exploring AI agents,
+  and shipping open source.
 focus:
-  - responsive web apps (React, TypeScript, Tailwind CSS, Supabase)
-  - AI agents (tool calling, memory, agent workflows)
-  - open-source contributions, Git & GitHub fundamentals, GSoC prep
-  - competitive programming, problem-solving, ICPC prep
-open_for: [collaboration, open-source, interesting builds]
+  - web apps (React, TS, Tailwind, Supabase)
+  - AI agents (tools, memory, workflows)
+  - open source, Git fundamentals & GSoC
+  - competitive programming & ICPC prep
+open_for:
+  - collaboration
+  - open-source
+  - interesting builds
 status: "learning, building, shipping"
 ```
 
 <p align="center">
-  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg?v=cyberpunk">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=cyberpunk">
+    <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  </picture>
 </p>
 
 ### `$ cat ~/stack.yml`
@@ -46,7 +67,11 @@ tooling:   [Git, GitHub Actions]
 ```
 
 <p align="center">
-  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg?v=cyberpunk">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=cyberpunk">
+    <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  </picture>
 </p>
 
 ### `$ ls ~/projects`
@@ -56,7 +81,11 @@ tooling:   [Git, GitHub Actions]
   `React` `TypeScript` `Vite` `Tailwind CSS` `shadcn/ui` `Supabase`
 
 <p align="center">
-  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg?v=cyberpunk">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=cyberpunk">
+    <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  </picture>
 </p>
 
 ### `$ ./pacman --eat-contributions`
@@ -70,7 +99,11 @@ tooling:   [Git, GitHub Actions]
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg?v=cyberpunk">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=cyberpunk">
+    <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  </picture>
 </p>
 
 ### `$ gh stats --me`
@@ -84,14 +117,18 @@ tooling:   [Git, GitHub Actions]
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg?v=cyberpunk">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=cyberpunk">
+    <img src="./assets/divider.svg?v=cyberpunk" width="100%" alt="divider" />
+  </picture>
 </p>
 
 ### `$ ping --connect`
 
 <p align="center">
   <a href="https://github.com/AyushGupta-08"><img src="https://img.shields.io/badge/GITHUB-0b1020?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/ayushguptacodes"><img src="https://img.shields.io/badge/LINKEDIN-0b1020?style=for-the-badge&logo=linkedin&logoColor=7c5cff" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/ayushguptacodes"><img src="https://img.shields.io/badge/LINKEDIN-0b1020?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzdjNWNmZiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMCAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMSAxIDIuMDYzIDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="https://codeforces.com/profile/ayushgupta010108"><img src="https://img.shields.io/badge/CODEFORCES-0b1020?style=for-the-badge&logo=codeforces&logoColor=ff2e97" alt="Codeforces" /></a>
   <a href="mailto:ayushgupta010108@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0b1020?style=for-the-badge&logo=gmail&logoColor=00f5a0" alt="Email" /></a>
 </p>
